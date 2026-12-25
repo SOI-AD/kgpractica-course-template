@@ -1,6 +1,6 @@
 # Visuals
 
-Use a visual when something **changes, moves or is hard to see**. One visual shows one idea. Write its data to `visualizations/<id>.json` and place it with:
+Use a visual when something **changes, moves or is hard to see**. One visual shows one idea. Draw the thing itself with `picture` before you think of cards and arrows. Write its data to `visualizations/<id>.json` and place it with:
 
 ```md
 :::interactive{type="lab" id="bill"}
@@ -11,6 +11,7 @@ The examples show the format only. Text fields are plain text, not Markdown.
 
 | To show | Use |
 |---|---|
+| **The real thing**, and what happens when you change it | `picture` |
 | Something travelling between parts, or a system in different situations | `scene` |
 | Python variables changing | `python trace` code block in the lesson |
 | A query filtering or joining rows | `sql trace` code block in the lesson |
@@ -25,7 +26,7 @@ The examples show the format only. Text fields are plain text, not Markdown.
 | A quick check in a lesson | `check` |
 | A fixed structure | `mermaid` code block in the lesson |
 
-Use at least 3 different kinds in a module. Nothing plays by itself.
+The format of `picture` is in `guide/picture.md`. Every module has 2 or more `picture`s: one in the first section and one for its hardest idea. Use at least 3 different kinds in a module. At most a third of the visuals may be cards, arrows or text (`scene`, `explore`, `compare`, `sort`, `walkthrough`, `check`, `mermaid`). Nothing plays by itself.
 
 ## `scene`: parts with things moving between them
 
